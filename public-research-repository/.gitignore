@@ -1,0 +1,19 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Keep application scaffolding out of this repository
+node_modules/
+.next/
+dist/
+build/
+src/
+app/
+pages/
+components/
+cloudflare/
+.vercel/
+
